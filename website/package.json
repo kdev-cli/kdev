@@ -12,18 +12,18 @@
     "check:links": "node scripts/check-links.mjs"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/sitemap": "^3.7.7",
     "@fontsource-variable/geist": "^5.3.0",
     "@fontsource-variable/geist-mono": "^5.3.0",
     "@fontsource/silkscreen": "^5.3.0",
-    "astro": "^7.4.13"
+    "astro": "^7.4.14"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@puppeteer/browsers": "^3.3.0",
+    "@puppeteer/browsers": "^3.3.1",
     "pagefind": "^1.6.0",
     "typescript": "^5.9.3",
-    "wrangler": "^4.168.0"
+    "wrangler": "^4.170.0"
   },
   "allowScripts": {
     "esbuild@0.28.2": true,
